@@ -7,9 +7,9 @@
     "node": ">=24"
   },
   "devDependencies": {
-    "@anthropic-ai/claude-code": "2.1.310",
-    "@biomejs/biome": "2.6.3",
-    "typescript": "7.0.2"
+    "@anthropic-ai/claude-code": "2.1.353",
+    "@biomejs/biome": "2.6.11",
+    "typescript": "7.1.2"
   },
   "devEngines": {
     "packageManager": {
